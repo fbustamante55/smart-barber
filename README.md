@@ -1,15 +1,21 @@
 # Smart Barber
 
-Sistema de citas para barbería. Proyecto de curso.
+Aplicación web de citas para una barbería: los clientes reservan en línea y la barbería administra horarios, servicios y personal. Proyecto de curso hecho en equipo.
 
 ## Tecnologías
-HTML, CSS y JavaScript sin frameworks, PHP 8 con MySQLi (consultas preparadas) y MySQL o MariaDB.
+HTML, CSS y JavaScript sin frameworks, PHP 8 con MySQLi, y MySQL o MariaDB.
 
 ## Qué incluye
-- Registro, inicio de sesión y reserva de citas para clientes.
-- Administración de horarios, catálogo, personal y reportes.
+- **Clientes:** registro, inicio de sesión y reserva de citas.
+- **Administración:** horarios, catálogo de servicios, personal y reportes.
+- **API en PHP:** consultas preparadas y contraseñas guardadas con `password_hash`.
 
 ## Cómo ejecutarlo
-Copiar la carpeta en `htdocs` de XAMPP e importar `sql/smartbarber.sql`. La configuración está en `api/config.php` y los pasos completos en [MANUAL.md](MANUAL.md).
+1. Copiar la carpeta en `htdocs` de XAMPP.
+2. Importar `sql/smartbarber.sql` en MySQL.
+3. Revisar la conexión en `api/config.php`.
 
-Los usuarios del script son datos de prueba.
+Los pasos completos están en [MANUAL.md](MANUAL.md).
+
+## Alcance
+Es un proyecto académico para usar en local. Los usuarios incluidos son datos de prueba.
